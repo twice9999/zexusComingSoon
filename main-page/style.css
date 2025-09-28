@@ -2,9 +2,6 @@
     display: flex;
 }
 
-
-
-
 .left-part {
     display: flex;
     flex-direction: column;
@@ -124,7 +121,9 @@ a {
     &:hover {
         background-color: rgb(68, 68, 255);
     }
-    
+    &:active {
+        background-color: rgb(0, 0, 126);
+    }
 }
 
 
