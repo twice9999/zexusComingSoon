@@ -2,6 +2,11 @@
     display: flex;
 }
 
+body {
+    margin: 0;
+}
+
+
 .left-part {
     display: flex;
     flex-direction: column;
